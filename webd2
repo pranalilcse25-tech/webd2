@@ -1,0 +1,16 @@
+<html>
+<head><title> My basic html code </title>
+</head>
+<body bgcolor = "blue" >
+<header>
+<h1 align="centre" > WELCOME </h1>
+</header>
+<p>The whether is good.</br>
+<b> </b> am <i> Pranali </i> Lambat <br>
+I am <u> CSE </u> student. </p>
+<footer>
+<p>
+I am curious about web development.</p>
+</footer>
+</body>
+</html>
